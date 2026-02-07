@@ -1,7 +1,7 @@
 export const courses: Course[] = [
   {
     id: '1',
-    title: 'PRP Reconquista',
+    title: 'PRP Reconquista - Nivel II',
     thumbnail: 'https://i.ibb.co/CK8F67my/Editedimage-1765052659367.png',
     link: 'https://semloginplan.vercel.app/',
     items: [
