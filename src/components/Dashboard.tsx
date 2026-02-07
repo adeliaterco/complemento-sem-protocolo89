@@ -196,11 +196,7 @@ export default function Dashboard({ onSelectCourse, onLogout, theme, onToggleThe
                         🔓 Desbloquear Ahora
                       </button>
 
-                      {/* Contador de Compras (simulado) */}
-                      <p className="text-center text-xs text-gray-600 dark:text-gray-400 flex items-center justify-center gap-1">
-                        <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
-                        23 personas están viendo esto
-                      </p>
+                      {/* ✂️ REMOVIDO: Contador falso de "23 personas están viendo esto" */}
                     </div>
                   ) : (
                     <div className="flex items-center justify-between">

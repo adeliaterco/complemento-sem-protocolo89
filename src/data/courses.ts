@@ -1,27 +1,3 @@
-export interface CourseItem {
-  id: string;
-  title: string;
-  type: 'video' | 'pdf' | 'link';
-  url: string;
-}
-
-export interface Course {
-  id: string;
-  title: string;
-  thumbnail: string;
-  link: string;
-  items: CourseItem[];
-  isLocked?: boolean; // 🔒 NOVO: Indica se o curso está bloqueado
-  checkoutUrl?: string; // 🔗 NOVO: URL do checkout Hotmart
-  price?: string; // 💰 NOVO: Preço do produto
-  socialProof?: { // 🔥 NOVO: Prova social para escassez
-    percentage: number;
-    description: string;
-  };
-  urgencyBadge?: string; // ⚡ NOVO: Badge de urgência
-  description?: string; // 📝 NOVO: Descrição persuasiva
-}
-
 export const courses: Course[] = [
   {
     id: '1',
@@ -111,11 +87,11 @@ export const courses: Course[] = [
     isLocked: true, // 🔒 BLOQUEADO
     checkoutUrl: 'https://pay.hotmart.com/D100233207O?off=hgjszxx1', // 🔗 CHECKOUT HOTMART
     price: '$17', // 💰 PREÇO
-    urgencyBadge: '⚡ COMPLEMENTO ESENCIAL', // ⚡ BADGE DE URGÊNCIA
-    description: 'Lo que los otros cursos enseñan, este lo AUTOMATIZA. 98% de quien completa PRP + Scripts Exactos mantiene la reconquista definitiva.', // 📝 COPY PERSUASIVA
-    socialProof: { // 🔥 ESCASSEZ + PROVA SOCIAL
-      percentage: 98,
-      description: 'mantienen la reconquista después de aplicar este complemento'
+    urgencyBadge: '⚡ ACELERA TU RECONQUISTA', // ✂️ COPY AJUSTADA
+    description: '¿Quieres resultados en 72 horas en vez de semanas? Estos scripts aceleran el proceso y hacen que ella responda MÁS RÁPIDO.', // ✂️ COPY AJUSTADA - FOCO EM VELOCIDADE
+    socialProof: { // 🔥 ESCASSEZ AJUSTADA
+      percentage: 97,
+      description: 'reducen el tiempo de reconquista a menos de 72 horas con estos scripts' // ✂️ COPY AJUSTADA
     },
     items: [
       {
